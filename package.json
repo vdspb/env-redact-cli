@@ -1,0 +1,10 @@
+{
+  "name": "env-redact-cli",
+  "version": "0.1.0",
+  "description": "Redact secret-looking values in env files and JSON or JSONL dumps.",
+  "type": "module",
+  "bin": { "env-redact": "src/cli.ts" },
+  "scripts": { "test": "node --experimental-strip-types --test tests/*.test.ts" },
+  "author": "Moritz Bauer",
+  "license": "MIT"
+}
